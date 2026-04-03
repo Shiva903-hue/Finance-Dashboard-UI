@@ -14,11 +14,11 @@ export function DashboardHeader({
           </p>
           <div className="space-y-1">
             <h1 className="text-2xl font-semibold tracking-tight text-slate-900 dark:text-white sm:text-3xl">
-              Personal money pulse
+              Personal money
             </h1>
-            <p className="max-w-2xl text-sm text-slate-600 dark:text-slate-300 sm:text-base">
+            {/* <p className="max-w-2xl text-sm text-slate-600 dark:text-slate-300 sm:text-base">
               Track balances, transactions, and spending patterns with a role-aware interface.
-            </p>
+            </p> */}
           </div>
         </div>
 
